@@ -1,0 +1,494 @@
+# word: other words that mean nearly the same. They are never wrong answers for each other.
+abroad: foreign
+accept: agree, allow, get, permission, receive, respect, suffer, surrender, welcome
+active: alive, busy, intelligent, speed, suddenly
+actor: player, worker
+add: change, increase, lend, mix, state
+advise: discuss, state, warn
+age: change, old age
+ago: past
+agree: accept, allow, arrange, equal, meet, permission, rhyme, surrender
+alive: active
+allow: accept, agree, permission, suffer, surrender, trust
+almost: nearly
+alone: lonely, only
+anchor: fix
+ancient: past
+anger: experience, steam
+announce: state, thank
+apology: excuse
+appear: lift, peep, shine, surface
+arch: bend
+argue: argument, conversation, defend, discuss, fence, quarrel, reason
+argument: argue, conversation, discuss
+arrange: agree, chain, change, decorate, order, pair, wave
+arrest: defend, get, pinch, prison, prisoner
+arrive: get
+ashamed: guilty
+attack: bait, battle, beat, begin, blister, claw, get, quarrel, sting, surprise, war, whip
+attic: dome
+bait: attack, rag, tease
+bat: beat, blink, cream, crush, lick
+battle: attack, beat, quarrel, sting, war
+beast: frightened
+beat: attack, bat, battle, cheat, cream, crush, deck, defeat, drum, escape, get, lick, measure, quarrel, riddle, sail, screw, shape, sting, war, whip
+beauty: lovely
+begin: attack, beginning, bud, dawn, enter, get
+beginning: begin
+bend: arch, bow, crawl, fold, lean, twist
+blame: crime, criminal, guilty
+blink: bat
+blister: attack, change, whip
+border: edge, meet
+boss: landlord, leader, officer, owner, stamp
+bottom: understand
+bow: bend, stem
+breeze: travel
+bright: intelligent
+broken: low
+bud: begin
+building: cottage, indoors, landlord, mansion
+burn: burning, coal, damage, destroy, experience, flame, shine, sting, waste
+burning: burn, important
+burrow: dig, tunnel
+bury: fix, forget
+busy: active
+carve: grave, shape
+cave: hollow, sap
+chain: arrange, fix
+change: add, age, arrange, blister, crush, cure, damage, dawn, decorate, decrease, depart, die, divide, drop, equal, evaporate, exchange, experience, fill, fix, fold, freeze, get, glass, gum, improve, increase, lend, lift, loose, mat, mix, muddy, obtain, part, poison, prepare, receive, roll, separate, shallow, shape, speed, travel, veil, warm
+cheap: loud, tasteless
+cheat: beat, crush, fake, false, liar, lie, pluck, rob, screw, wander
+chew: grind, gum
+chimney: path, railway track, street
+chin: lift
+chirp: peep
+choice: like, prize, wish
+claw: attack
+cliff: drop
+cloudy: foggy, mist, muddy
+clumsy: fool, foolish, stupid
+coal: burn
+collect: gather, get, harvest, pluck, reap
+companion: friendship, partner
+competition: rival
+complain: scold
+continent: enough, expensive, genius, huge, many, quite, several, soon, tiny
+continue: cover, limp, roar, spread, sweep, travel, wander
+conversation: argue, argument, discuss
+copper: surface
+cottage: building, indoors, landlord, mansion
+cotton: like
+courage: encourage, fearless
+cover: continue, crown, discuss, frost, handle, hatch, hop, meet, mist, multiply, paint, pair, protect, robe, spread, steel, straw, surface, sweep, wrap
+crane: stretch
+crawl: bend, loudly, strength, travel
+cream: bat, beat, crush, lick, ointment
+crime: blame, criminal, guilty
+criminal: blame, crime, guilty
+crop: fix, graze, harvest, pasture, pinch, prepare
+crowd: fill, gather, meet, stream
+crown: cover, peak
+crush: bat, beat, change, cheat, cream, defeat, lick, screw, separate, squeeze, stamp, telescope, whip
+cure: change, disease, heal, infection, patient
+custom: law, rule
+cyclone: downpour, drizzle
+damage: burn, change, frost, rust, spoil
+dawn: begin, change
+death: die, murder, murderer, starve
+deck: beat, decorate
+decorate: arrange, change, deck, pipe
+decrease: change
+defeat: beat, crush, destroy, surrender
+defend: argue, arrest, excuse, protect, reason
+depart: change, part
+describe: discover
+destination: finish
+destroy: burn, defeat, fracture, get, spoil, waste
+die: change, death, disappear, experience, murder, murderer, starve, suffer
+dig: burrow, grind, hollow, lift, spade, tunnel, understand
+disappear: die, evaporate, finish
+discover: describe, explorer, leak, notice, search, spy, witness
+discuss: advise, argue, argument, conversation, cover, handle
+disease: cure, infection, patient
+distance: length
+district: order
+divide: change, part, quarter, scatter, separate
+dome: attic
+downpour: cyclone, drizzle
+drag: search, sweep, travel
+drain: flow, waste
+dream: imagine
+drizzle: cyclone, downpour
+drop: change, cliff, forget, log, sack, spend, waste
+drum: beat
+earn: get, profit, sack
+edge: border, meet
+effort: sweat
+encourage: courage, fearless, get
+enormous: huge
+enough: continent, expensive, genius, huge, many, quite, several, soon, tiny
+enter: begin, get, log
+equal: agree, change, rival
+escape: beat, get, leak, refuse
+evaporate: change, disappear
+exchange: change
+excuse: apology, defend, explain, forgive, request
+expensive: continent, enough, genius, huge, many, quite, several, soon, tiny, wealth, wealthy
+experience: anger, burn, change, die, get, harbour, meet, pride, receive, regret, shine, suffer, taste, witness
+explain: excuse, state
+explorer: discover, search
+failure: loser
+faith: hope, religion, trust
+fake: cheat, false, liar, lie, pretend
+false: cheat, fake, liar, lie
+famous: popular
+fan: sieve
+fearless: courage, encourage
+fence: argue, protect, quarrel, receive
+fill: change, crowd, fix, meet, repair, swamp
+finish: destination, disappear, polish, surface
+fix: anchor, bury, chain, change, crop, fill, get, hole, improve, prepare, repair, sew, wire
+flame: burn, shine
+float: smooth, stream, travel
+flock: fold, gather, meet, travel
+flow: drain, stream, waste
+foggy: cloudy
+fold: bend, change, flock, pinch, wrinkle
+fool: clumsy, foolish, sap, stupid, waste
+foolish: clumsy, fool, stupid
+forbid: refuse, spoil
+foreign: abroad, strange
+forget: bury, drop
+forgive: excuse
+fracture: destroy
+fragile: weakness
+freeze: change, freezing, frost, suffer
+freezing: freeze
+friendship: companion, partner
+frightened: beast
+frost: cover, damage, freeze
+funny: strange
+future: next
+gather: collect, crowd, flock, harvest, increase, meet, pluck, reap, reason, search, sew
+generous: kind, kindness
+genius: continent, enough, expensive, huge, intelligence, knowledge, many, quite, several, soon, tiny, wisdom
+gentle: kind
+get: accept, arrest, arrive, attack, beat, begin, change, collect, destroy, earn, encourage, enter, escape, experience, fix, obtain, profit, rag, receive, rent, riddle, share, suffer, understand
+ghost: travel
+glass: change
+gloomy: low, sorrow, suffer
+glue: gum
+grave: carve, important, tomb
+graze: crop, pasture
+greed: selfish
+grind: chew, dig, shape
+guess: imagine, lick, pretend, solve
+guilty: ashamed, blame, crime, criminal
+gum: change, chew, glue
+habit: use
+handle: cover, discuss, spoil, sweep
+harbour: experience, shelter
+harvest: collect, crop, gather, reap
+hatch: cover, invent, multiply
+headache: worry
+heal: cure, improve
+height: peak
+hill: shape
+hole: fix, hollow, trap
+hollow: cave, dig, hole
+holy: pure
+honest: honesty, loyal, real, really
+honesty: honest, loyal, real, really
+hop: cover, travel
+hope: faith, trust, wish
+huge: continent, enormous, enough, expensive, genius, many, quite, several, soon, tiny
+hump: pair, screw, swelling
+hunt: search
+hurry: speed, travel
+imagine: dream, guess
+important: burning, grave, main, special
+improve: change, fix, heal, lift, perfect, polish, repair
+increase: add, change, gather, multiply, stretch
+indoors: building, cottage, landlord, mansion
+infection: cure, disease, patient
+insult: low
+intelligence: genius, knowledge, news, wisdom
+intelligent: active, bright, speed, suddenly
+interest: worry
+invent: hatch
+journey: sail, travel
+juicy: spicy
+kennel: shelter
+kind: generous, gentle, kindness
+kindness: generous, kind
+kneel: rest
+knowledge: genius, intelligence, wisdom
+landlord: boss, building, cottage, indoors, leader, mansion, officer, owner
+late: modern, past
+law: custom, rule
+leader: boss, landlord, officer, owner
+leak: discover, escape
+lean: bend, slope, suffer, trust, weather
+leather: whip
+lend: add, change, loan, trust
+length: distance
+liar: cheat, fake, false, lie
+lick: bat, beat, cream, crush, guess, riddle, solve, understand
+lie: cheat, fake, false, liar, rest, stretch
+lift: appear, change, chin, dig, improve, pinch, steal, steam, travel
+like: choice, cotton, same, wish
+limp: continue
+liquid: smooth
+loan: lend, trust
+log: drop, enter
+lonely: alone
+loose: change, release
+loser: failure
+loss: release
+loud: cheap, loudly, noisy, tasteless
+loudly: crawl, loud, strength
+lovely: beauty
+low: broken, gloomy, insult
+loyal: honest, honesty, real, really
+main: important, special
+mansion: building, cottage, indoors, landlord
+many: continent, enough, expensive, genius, huge, quite, several, soon, tiny
+mat: change, twist
+measure: beat, praise, weigh
+medicine: ointment, pill, treatment
+meet: agree, border, cover, crowd, edge, experience, fill, flock, gather, receive, rub, suffer, visit
+mine: tap
+mist: cloudy, cover
+mix: add, change
+modern: late
+muddy: change, cloudy
+multiply: cover, hatch, increase
+murder: death, die, murderer, starve
+murderer: death, die, murder, starve
+musician: player
+nearly: almost
+nerve: steel
+news: intelligence
+next: future
+noisy: loud
+notice: discover, peep, spy, stare
+obtain: change, get, receive
+offer: request, threaten, worship
+office: part
+officer: boss, landlord, leader, owner
+ointment: cream, medicine, pill, treatment
+old age: age
+only: alone, single
+order: arrange, district, request, visit, warn, wish
+owner: boss, landlord, leader, officer
+paint: cover, surface
+pair: arrange, cover, hump, screw
+part: change, depart, divide, office, scatter, separate, share
+partner: companion, friendship
+past: ago, ancient, late
+pasture: crop, graze
+path: chimney, railway track, street
+patient: cure, disease, infection
+peak: crown, height
+peep: appear, chirp, notice, stare
+perfect: improve, polish, pure
+permission: accept, agree, allow, surrender
+pill: medicine, ointment, treatment
+pinch: arrest, crop, fold, lift, squeeze, steal
+pipe: decorate
+pirate: rob, robber, robbery, steal, theft
+player: actor, musician
+plough: travel
+pluck: cheat, collect, gather, rob, roll, squeeze, steal
+poison: change
+polish: finish, improve, perfect, shine, smooth
+popular: famous
+praise: measure
+prepare: change, crop, fix
+pretend: fake, guess
+pride: experience, proud
+prison: arrest, prisoner
+prisoner: arrest, prison
+private: secret
+prize: choice, respect, treasure
+profit: earn, get, sack
+protect: cover, defend, fence
+proud: pride, swollen
+proverb: saw
+puppet: tool
+pure: holy, perfect
+purpose: reason, use
+purse: wrinkle
+quarrel: argue, attack, battle, beat, fence, sting, war
+quarter: divide
+quite: continent, enough, expensive, genius, huge, many, several, soon, tiny
+rag: bait, get, scold, tease
+railway track: chimney, path, street
+real: honest, honesty, loyal, really
+really: honest, honesty, loyal, real
+reap: collect, gather, harvest
+reason: argue, defend, gather, purpose
+receive: accept, change, experience, fence, get, meet, obtain, suffer, welcome
+refuse: escape, forbid, regret
+regret: experience, refuse, sorrow
+rein: rule
+release: loose, loss, sack
+religion: faith
+rent: get
+repair: fill, fix, improve, travel
+reply: return, state
+request: excuse, offer, order, tap
+respect: accept, prize
+rest: kneel, lie
+result: solution
+return: reply, travel
+rhyme: agree
+rib: tease
+riddle: beat, get, lick, sieve, solve
+rival: competition, equal
+roar: continue
+rob: cheat, pirate, pluck, robber, robbery, squeeze, steal, theft
+robber: pirate, rob, robbery, theft
+robbery: pirate, rob, robber, theft
+robe: cover
+roll: change, pluck, shape, steal, swan, travel, wander, wave, wrap
+rotten: stinking
+rub: meet, worry
+rule: custom, law, rein
+rust: damage, rusty
+rusty: rust
+sack: drop, earn, profit, release
+saddle: weight
+safe: safety
+safety: safe
+sail: beat, journey, swan, sweep, travel, weather
+same: like
+sap: cave, fool
+saw: proverb
+scatter: divide, part, separate, spread
+science: skill
+scold: complain, rag
+screw: beat, cheat, crush, hump, pair
+search: discover, drag, explorer, gather, hunt
+secret: private
+selfish: greed
+separate: change, crush, divide, part, scatter, sieve, size, stamp, tease
+several: continent, enough, expensive, genius, huge, many, quite, single, soon, tiny
+sew: fix, gather
+shallow: change
+shape: beat, carve, change, grind, hill, roll, stamp, twist
+share: get, part, use
+shelter: harbour, kennel
+shine: appear, burn, experience, flame, polish, smooth
+sieve: fan, riddle, separate
+silence: silent
+silent: silence
+single: only, several, uniform
+size: separate, surface
+skill: science
+slope: lean
+slum: spend
+smooth: float, liquid, polish, shine
+solid: whole
+solution: result
+solve: guess, lick, riddle, understand
+soon: continent, enough, expensive, genius, huge, many, quite, several, tiny
+sorrow: gloomy, regret, suffer
+spade: dig
+special: important, main
+speed: active, change, hurry, intelligent, suddenly, travel
+spend: drop, slum, waste
+spicy: juicy
+spoil: damage, destroy, forbid, handle, stretch
+spread: continue, cover, scatter, straw, travel
+spy: discover, notice
+squeeze: crush, pinch, pluck, rob, stamp, telescope
+stamp: boss, crush, separate, shape, squeeze
+stare: notice, peep
+starve: death, die, murder, murderer, suffer, thirst
+state: add, advise, announce, explain, reply
+steal: lift, pinch, pirate, pluck, rob, roll
+steam: anger, lift, travel
+steel: cover, nerve, sword
+stem: bow
+sting: attack, battle, beat, burn, quarrel, suffer, war
+stinking: rotten
+stormy: wild
+straight: transparent
+strange: foreign, funny
+straw: cover, spread
+stream: crowd, float, flow
+street: chimney, path, railway track
+strength: crawl, loudly
+stretch: crane, increase, lie, spoil
+stupid: clumsy, fool, foolish, thick
+success: winner
+suddenly: active, intelligent, speed
+suffer: accept, allow, die, experience, freeze, get, gloomy, lean, meet, receive, sorrow, starve, sting
+surface: appear, copper, cover, finish, paint, size
+surprise: attack, surprised
+surprised: surprise
+surrender: accept, agree, allow, defeat, permission
+swamp: fill
+swan: roll, sail, sweep, travel, wander
+sweat: effort
+sweep: continue, cover, drag, handle, sail, swan
+swelling: hump
+swollen: proud
+sword: steel
+tap: mine, request, use
+taste: experience
+tasteless: cheap, loud
+tease: bait, rag, rib, separate
+telescope: crush, squeeze
+thank: announce
+theft: pirate, rob, robber, robbery
+thick: stupid
+thirst: starve
+threaten: offer, warn
+tiny: continent, enough, expensive, genius, huge, many, quite, several, soon
+tomb: grave
+tool: puppet
+transparent: straight
+trap: hole
+travel: breeze, change, continue, crawl, drag, float, flock, ghost, hop, hurry, journey, lift, plough, repair, return, roll, sail, speed, spread, steam, swan, visit, wander, whistle
+treasure: prize
+treatment: medicine, ointment, pill
+trust: allow, faith, hope, lean, lend, loan, wish
+tunnel: burrow, dig
+twist: bend, mat, shape, wave, worm
+understand: bottom, dig, get, lick, solve
+uniform: single
+use: habit, purpose, share, tap, waste
+veil: change
+visit: meet, order, travel
+wander: cheat, continue, roll, swan, travel
+war: attack, battle, beat, quarrel, sting
+warm: change
+warn: advise, order, threaten
+waste: burn, destroy, drain, drop, flow, fool, spend, use, wild
+wave: arrange, roll, twist
+weakness: fragile
+wealth: expensive, wealthy
+wealthy: expensive, wealth
+weather: lean, sail
+weigh: measure
+weight: saddle
+welcome: accept, receive
+whip: attack, beat, blister, crush, leather
+whistle: travel
+whole: solid
+wild: stormy, waste
+winner: success
+wire: fix
+wisdom: genius, intelligence, knowledge
+wish: choice, hope, like, order, trust
+witness: discover, experience
+worker: actor
+worm: twist
+worried: worry
+worry: headache, interest, rub, worried
+worship: offer
+wrap: cover, roll
+wrinkle: fold, purse
